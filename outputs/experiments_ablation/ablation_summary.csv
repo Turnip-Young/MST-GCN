@@ -1,0 +1,4 @@
+﻿ablation,ablation_note,val_rmse,test_rmse,delta_val_rmse_vs_full,delta_test_rmse_vs_full,interpretation
+tcn_meteo_history,去掉GCN和土壤高程分支，保留气象和历史单产,58.03240948240383,303.1469494822557,-25.27120726183785,48.55722556587631,positive_delta_means_full_model_is_better
+gcn_static_history,去掉TCN和气象时序分支，保留GCN、静态特征和历史单产,52.949278874747954,350.1319387091034,-30.354337869493726,95.542214792724,positive_delta_means_full_model_is_better
+tcn_mlp_meteo_static_history,用MLP替代GCN融合静态特征，保留历史单产,60.51686142205737,433.6467772863757,-22.786755322184312,179.0570533699963,positive_delta_means_full_model_is_better
